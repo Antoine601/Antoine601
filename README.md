@@ -1,12 +1,20 @@
  <div align="center">
 
+# ANTOINE GOI
+
+**Entreprendre · Développer · Construire**
+
 <a href="https://goi.vitagroup.fr/">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:7a7a7a,100:252525&text=ANTOINE%20GOI&fontColor=f2f2f2&fontSize=58&fontAlignY=38&desc=DEVELOPER%20%7C%20ENTREPRENEUR%20%7C%20BUILDER&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-7a7a7a?style=for-the-badge&logo=googlechrome&logoColor=f2f2f2" alt="Portfolio"/>
+</a>
+<a href="https://github.com/Antoine601">
+  <img src="https://img.shields.io/badge/GITHUB-7a7a7a?style=for-the-badge&logo=github&logoColor=f2f2f2" alt="GitHub"/>
+</a>
+<a href="mailto:antoine.goi.2000@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT-7a7a7a?style=for-the-badge&logo=gmail&logoColor=f2f2f2" alt="Contact"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7A7A7A&center=true&vCenter=true&width=650&lines=I+build+ideas+into+real+projects.;Developer+by+curiosity%2C+entrepreneur+by+ambition.;Think+different.+Build+different.;Always+learning.+Always+building." />
-
-[Portfolio](https://goi.vitagroup.fr/) · [GitHub](https://github.com/Antoine601)
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3000&pause=900&color=7A7A7A&center=true&vCenter=true&width=600&lines=Building+projects+and+ideas.;Learning+by+doing.;Interested+in+technology+and+entrepreneurship." alt="Typing SVG"/>
 
 </div>
 
@@ -14,103 +22,80 @@
 
 ## About me
 
-```js
-const antoine = {
-    name: "Antoine Goi",
-    role: ["Developer", "Entrepreneur", "Project Builder"],
-    mindset: "Think independently. Build relentlessly.",
-    interests: [
-        "Software development",
-        "Entrepreneurship",
-        "Artificial Intelligence",
-        "Infrastructure & Self-hosting",
-        "Open Source"
-    ],
-    currentlyBuilding: "New ideas and ambitious projects",
-    philosophy: "Ideas are worth nothing without execution."
-};
-```
+I'm Antoine, a French student interested in technology, entrepreneurship and building things from scratch.
 
-I enjoy imagining, designing and developing projects that turn ideas into something real.
+I enjoy bringing people together, exploring new ideas and turning concepts into real projects. I'm naturally curious, sociable and motivated by learning through experience rather than simply following instructions.
 
-I'm interested in much more than code: understanding how things work, building businesses, creating ecosystems and exploring new technologies.
+Outside of technology, I enjoy skiing, surfing, boating, travelling, music and sports.
 
-I believe in independent thinking, experimentation and continuous learning.
+I don't have a fixed path in mind. I'm interested in discovering new opportunities, meeting ambitious people and developing projects that can grow over time.
 
-**My goal isn't simply to follow the path. It's to build my own.**
-
-## My ecosystem
+**My philosophy:** learn by doing, stay curious and keep building.
 
 <div align="center">
 
-<a href="https://vitagroup.fr"><img src="https://img.shields.io/badge/VitaGroup-7a7a7a?style=for-the-badge" /></a>
-<a href="https://tradepulse.fr"><img src="https://img.shields.io/badge/TradePulse-252525?style=for-the-badge" /></a>
-<a href="https://revamply.fr"><img src="https://img.shields.io/badge/Revamply-7a7a7a?style=for-the-badge" /></a>
-
-</div>
-
-| Project | Description |
-|---|---|
-| [VitaGroup](https://vitagroup.fr) | Building an ecosystem of digital projects and platforms. |
-| [TradePulse](https://tradepulse.fr) | AI-powered multi-market trading platform. |
-| [Revamply](https://revamply.fr) | Discovering opportunities to renovate and modernize websites. |
-| Twoine | Open-source website management and infrastructure. |
-| Briance | A digital platform within the VitaGroup ecosystem. |
-
-## Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,vite,html,css,tailwind,mongodb,python,tensorflow,linux,docker,git,github,vscode&perline=8" />
-
-</div>
-
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Antoine601&show_icons=true&hide_border=true&bg_color=00000000&title_color=7a7a7a&icon_color=7a7a7a&text_color=888888&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Antoine601&layout=compact&hide_border=true&bg_color=00000000&title_color=7a7a7a&text_color=888888" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Antoine601&hide_border=true&background=00000000&ring=7a7a7a&fire=7a7a7a&currStreakLabel=7a7a7a&sideLabels=888888&dates=888888" />
-
-</div>
-
-## Contribution graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Antoine601&bg_color=00000000&color=888888&line=7a7a7a&point=f2f2f2&area=true&hide_border=true" width="100%" />
-
-</div>
-
-## Contribution snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Antoine601/Antoine601/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+<a href="https://goi.vitagroup.fr/">
+  <img src="https://img.shields.io/badge/Discover_my_journey-7a7a7a?style=for-the-badge&logo=readme&logoColor=f2f2f2" alt="Discover my journey"/>
+</a>
 
 </div>
 
 ---
 
+## What I'm building
+
+A selection of projects I'm developing, exploring or contributing to.
+
+| Project | Description | Link |
+|---|---|---|
+| **VitaGroup** | An entrepreneurial ecosystem bringing different projects together. | [Website](https://vitagroup.fr/) |
+| **TradePulse** | An AI-powered multi-market trading project. | [Website](https://tradepulse.fr/) |
+| **Revamply** | Finding outdated websites and identifying opportunities to rebuild them. | [Website](https://revamply.fr/) |
+| **Twoine** | An open-source tool to manage and deploy websites across different technologies. | [GitHub](https://github.com/) |
+| **Briance** | A digital platform within the VitaGroup ecosystem. | [Portfolio](https://goi.vitagroup.fr/) |
+| **En Lumière** | A podcast highlighting young entrepreneurs and their journeys. | [Portfolio](https://goi.vitagroup.fr/) |
+
+---
+
+## Technologies & tools
+
 <div align="center">
 
-### THINK. BUILD. REPEAT.
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,vite,html,css,tailwind,mongodb,git,github,linux,docker,figma&theme=light" alt="Technologies"/>
 
-*The best way to predict the future is to build it.*
+</div>
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Antoine601&show_icons=true&hide_border=true&bg_color=00000000&title_color=7a7a7a&icon_color=7a7a7a&text_color=7a7a7a&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Antoine601&layout=compact&hide_border=true&bg_color=00000000&title_color=7a7a7a&text_color=7a7a7a" alt="Most used languages"/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Antoine601&bg_color=00000000&color=7a7a7a&line=7a7a7a&point=7a7a7a&area=true&hide_border=true" alt="Contribution graph"/>
+
+</div>
+
+---
+
+## Let's connect
+
+I'm always interested in meeting people, discovering ideas and working on new projects.
+
+<div align="center">
 
 <a href="https://goi.vitagroup.fr/">
-<img src="https://img.shields.io/badge/Explore%20my%20portfolio-7a7a7a?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/My_portfolio-7a7a7a?style=for-the-badge&logo=googlechrome&logoColor=f2f2f2" alt="Portfolio"/>
+</a>
+<a href="mailto:antoine.goi.2000@gmail.com">
+  <img src="https://img.shields.io/badge/Send_me_an_email-7a7a7a?style=for-the-badge&logo=gmail&logoColor=f2f2f2" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<sub>Designed & built by Antoine Goi · 2026</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:252525,100:7a7a7a&height=100&section=footer" width="100%" />
+<sub>Building things, one project at a time.</sub>
 
 </div>
